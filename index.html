@@ -151,8 +151,9 @@
             </div>
             <div class="card">
                 <h2>🌸 Відео з автозапуском</h2>
-                <video width="320" height="240" autoplay muted loop playsinline>
+                <video id="autoVideo" width="320" height="240" autoplay muted loop playsinline>
                     <source src="Chiwawa2.mp4" type="video/mp4">
+                    <source src="Chiwawa.mp4" type="video/mp4">
                     Ваш браузер не підтримує даний відео-формат
                 </video>
             </div>
@@ -162,6 +163,13 @@
             Відкрити кліп «Chiwawa» на YouTube ♡
         </a>
     </div>
+
+    <script>
+        const v = document.getElementById('autoVideo');
+        if (v) {
+            v.play().catch(() => {});
+        }
+    </script>
 
 </body>
 </html>
