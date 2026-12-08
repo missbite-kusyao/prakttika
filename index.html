@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Мультимедіа</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f5f7fb;
+      margin: 24px;
+    }
+    .media-block {
+      margin-bottom: 24px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Елементи мультимедіа на веб-сторінці</h1>
+
+  <div class="media-block">
+    <h2>Аудіо</h2>
+    <audio controls>
+      <source src="audi.mp3" type="audio/mpeg">
+      Ваш браузер не підтримує аудіоформат HTML5.
+    </audio>
+  </div>
+
+  <div class="media-block">
+    <h2>Відео з автозапуском</h2>
+    <video width="320" height="240" autoplay muted>
+      <source src="video.mp4" type="video/mp4">
+      Ваш браузер не підтримує відеоформат HTML5.
+    </video>
+  </div>
+
+  <div class="media-block">
+    <h2>Відео з керуванням</h2>
+    <video width="320" height="240" controls>
+      <source src="mov.mp4" type="video/mp4">
+      Ваш браузер не підтримує відеоформат HTML5.
+    </video>
+  </div>
+
+  <div class="media-block">
+    <h2>Відео з YouTube</h2>
+    <iframe width="420" height="315" src="https://www.youtube.com/embed/tgbNymZ7vqY" allowfullscreen></iframe>
+  </div>
+</body>
+</html>
