@@ -62,7 +62,7 @@
             display: flex;
             flex-direction: column;
             align-items: center;
-            justify-content: space-between;
+            justify-content: center;
         }
 
         .card:hover {
@@ -74,13 +74,13 @@
             font-size: 1.15em;
             color: #e65c9c;
             margin-top: 0;
-            margin-bottom: 12px;
+            margin-bottom: 14px;
         }
 
         iframe, video {
             width: 100%;
             max-width: 320px;
-            height: 200px;
+            height: 210px;
             border-radius: 16px;
             border: 3px solid #ffd6eb;
             background: #ffeef7;
@@ -88,7 +88,7 @@
 
         .audio-box {
             width: 100%;
-            min-height: 200px;
+            min-height: 210px;
             display: flex;
             align-items: center;
             justify-content: center;
@@ -97,17 +97,6 @@
         audio {
             width: 100%;
             max-width: 300px;
-        }
-
-        .badge {
-            display: inline-block;
-            background: #ffe0f0;
-            color: #d6458a;
-            padding: 4px 12px;
-            border-radius: 14px;
-            font-size: 0.85em;
-            font-weight: 700;
-            margin-top: 12px;
         }
 
         .footer-btn {
@@ -143,7 +132,6 @@
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                     allowfullscreen>
                 </iframe>
-                <span class="badge">YouTube iframe</span>
             </div>
             <div class="card">
                 <h2>🎵 Аудіо-файл (MP3)</h2>
@@ -153,7 +141,6 @@
                         Ваш браузер не підтримує даний аудіо-формат
                     </audio>
                 </div>
-                <span class="badge">Тег <audio controls></span>
             </div>
             <div class="card">
                 <h2>🧸 Відео з керуванням</h2>
@@ -161,15 +148,13 @@
                     <source src="Chiwawa.mp4" type="video/mp4">
                     Ваш браузер не підтримує даний відео-формат
                 </video>
-                <span class="badge">Тег <video controls></span>
             </div>
             <div class="card">
                 <h2>🌸 Відео з автозапуском</h2>
                 <video width="320" height="240" autoplay muted loop playsinline>
-                    <source src="Chiwawa.mp4" type="video/mp4">
+                    <source src="Chiwawa2.mp4" type="video/mp4">
                     Ваш браузер не підтримує даний відео-формат
                 </video>
-                <span class="badge">Тег <video autoplay></span>
             </div>
         </div>
 
